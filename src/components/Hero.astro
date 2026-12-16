@@ -6,7 +6,7 @@ import NewsletterForm from './NewsletterForm.astro';
   <div class="hero__left">
     <div class="hero__left-content">
       <p class="hero__eyebrow eyebrow">Forthcoming book</p>
-      <h1 class="hero__title">Leading<br />Robots</h1>
+      <h1 class="hero__title">Leading<br />Robots <span class="hero__subtitle">The AI Organisation</span></h1>
       <p class="hero__description">
         Your job is going to change. This is a guide for thinking through what that means for you, your skills, and the people you work with.
       </p>
@@ -14,9 +14,10 @@ import NewsletterForm from './NewsletterForm.astro';
     </div>
   </div>
   <div class="hero__right">
-    <div class="cover" role="img" aria-label="Book cover: Leading Robots (placeholder)">
+    <div class="cover" role="img" aria-label="Book cover: Leading Robots: The AI Organisation (placeholder)">
       <div class="cover__in">
       <p class="cover__title">Leading<br />Robots</p>
+      <p class="cover__subtitle">The AI Organisation</p>
       <p class="cover__blurb">This is a guide for thinking through what that means for you, your skills, and the people you work with.</p>
       <div class="cover__gap"></div>
       <p class="cover__author">Gavin Wye</p>
@@ -56,6 +57,14 @@ import NewsletterForm from './NewsletterForm.astro';
     margin-bottom: 1.5rem;
   }
 
+  .hero__subtitle {
+    display: block;
+    margin-top: 0.75rem;
+    font-size: clamp(1.4rem, 3.2vw, 2.25rem);
+    line-height: 1.1;
+    color: var(--accent-text);
+  }
+
 
   .hero__description {
     font-size: clamp(1.1rem, 2.4vw, 1.5rem);
@@ -89,8 +98,14 @@ import NewsletterForm from './NewsletterForm.astro';
   }
 
   .cover__title {
-    font: 700 18cqw/1 var(--font-head);
+    font: 800 18cqw/1 var(--font-head);
     color: var(--white);
+    margin-bottom: 4cqw;
+  }
+
+  .cover__subtitle {
+    font: 800 8cqw/1.1 var(--font-head);
+    color: var(--ink);
     margin-bottom: 8cqw;
   }
 
