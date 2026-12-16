@@ -14,8 +14,8 @@
   --on-accent: #1a1a1a;
   --accent-text: #007cbd;
 
-  --font-head: 'Barlow Semi Condensed', 'Barlow', system-ui, sans-serif;
-  --font-body: 'Barlow', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-head: 'Sofia Sans', system-ui, sans-serif;
+  --font-body: 'Inclusive Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
 
   --reading-width: 68ch;
   --site-max-width: 72rem;
@@ -51,7 +51,7 @@ body {
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-head);
-  font-weight: 700;
+  font-weight: 800;
   line-height: 1.05;
   color: var(--charcoal);
   margin-top: 0;
@@ -91,9 +91,9 @@ svg {
   display: block;
 }
 
-/* Eyebrow: Barlow Semi Condensed 700, 20px, tracked caps */
+/* Eyebrow: Sofia Sans 800, tracked caps */
 .eyebrow {
-  font: 700 1.1rem/1 var(--font-head);
+  font: 800 1.1rem/1 var(--font-head);
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--charcoal);

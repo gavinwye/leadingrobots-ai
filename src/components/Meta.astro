@@ -6,7 +6,8 @@ interface Props {
 }
 
 const { title, description, ogImage = '/images/og-default.png' } = Astro.props;
-const fullTitle = title === 'Leading Robots' ? title : `${title} | Leading Robots`;
+const bookTitle = 'Leading Robots: The AI Organisation';
+const fullTitle = title === bookTitle ? title : `${title} | ${bookTitle}`;
 const canonicalUrl = new URL(Astro.url.pathname, Astro.site);
 ---
 <title>{fullTitle}</title>
